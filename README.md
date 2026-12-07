@@ -1,5 +1,9 @@
-# Vue 3 + Vite
+# How to run
+## Open Visual Studio code, go to terminal, and type ```npm run dev```.
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+# Tech stack
+- VueJS
+- CSS
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+# Demo Video
+Video demo link: [https://drive.google.com/file/d/1ToZtpSvJFruDDwabkx9QsrpqKtu7Q-eM/view?usp=sharing](https://drive.google.com/file/d/1ToZtpSvJFruDDwabkx9QsrpqKtu7Q-eM/view?usp=sharing)
