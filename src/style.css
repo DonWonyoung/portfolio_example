@@ -17,7 +17,7 @@
         border-color: var(--primary);
     }
     .from-primary {
-        --tw-gradient-from: car(--primary)
+        --tw-gradient-from: var(--primary)
     }
     .to-primary {
         --tw-gradient-to: var(--primary)
